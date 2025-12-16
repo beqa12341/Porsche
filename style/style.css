@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+@font-face {
+    font-family:Poppins-Thin ;
+    src: url(../fonts/Poppins-Thin.ttf);
+    }
+@font-face {
+    font-family:Poppins-Medium ;
+    src: url(../fonts/Poppins-Medium.ttf);
+}
+@font-face {
+    font-family: Poppins-SemiBold;
+    src: url(../fonts/Poppins-SemiBold.ttf);
+}
+@font-face {
+    font-family:poppins-regular ;
+    src: url(../fonts/Poppins-Regular.ttf);
+    }
+body{
+    background-color: #000000;
+}
+.mtavari {
+    width: 100%;
+    height: 1080px;
+    background-image: url(../img/0840_nevada_coupe_u-crane_AKOS0607_edit_V03-sky\ 1.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.gamwirvale{
+    width: 100%;
+    height: 1080px;
+    background-color: rgba(0, 0, 0, 0.5);
+    
+}
+h1 a{
+    color: #ffffff;
+     font-family: Poppins-Thin;
+     font-weight: 100;
+}
+header section{
+    padding: 12px 22px;
+}
+.mtavari h2{
+    font-family: Poppins-SemiBold;
+    text-align: center;
+    color: #ffffff;
+    font-size: 64px;
+    margin: 426px auto 0 auto;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #000000;
+    width: 982px;
+}
+h3, h4, p{
+    font-family:  Poppins-SemiBold; 
+    color: #ffffff;
+}
+.debili{
+    padding: 136px 44px 196px 50px;
+}
+
+h3{
+    font-size: 48px;
+    margin-bottom: 32px;
+}
+h4{
+    font-size: 32px;
+}
+p{
+    font-size: 32px;
+}
+footer{
+    padding: 106px 168px 76px 140px;
+    border-top: 1px solid #ffffff;
+}
+footer a{
+    
+    color: #ffffff;
+    font-family: Poppins-Medium;
+}
+footer li{
+    margin-bottom: 32px;
+}
+.porsche h2{
+    margin: 100px 0 204px 0;
+    color: #ffffff;
+    font-size: 64px;
+text-align: center;
+}
+.porsche{
+    font-family: Poppins-Medium ;
+}
+.porsche p{
+    font-size: 36px;
+    width: 1558px;
+    margin: 86px auto;
+}
+.porscheimg{
+    width: 1464px;
+    margin: 0 auto;
+}
+.porscheimg img{
+    width: 100%;
+}
+.porsche .disc{
+    margin-top: 336px;
+}
+.porsche .city{
+    text-align: left;
+     width: 1464px;
+    margin: 204px auto 32px auto;
+}
+.login{
+   width: 1440px ;
+   height: 1080px;
+   background-image: url(../img/845789e27868892b7c5b97758c3b3392\ 1\ \(1\).png); 
+}
+.loginbody{
+    background-color: #ffffff;
+}
+.login h1{
+    margin-left: 20px;
+}
+.loginmain h2{
+     font-family: Poppins-Thin;
+     font-size: 48px;
+      font-weight: 100;
+      text-align: center;
+      margin-top: 26px;
+}
+.loginbody.flex{
+    align-items: flex-start;
+}
+.loginmain.flex{
+    flex-direction: column;
+    justify-content: center;
+    align-content: space-around;
+    width: 480px;
+}
+.loginmain h3{
+     font-family: Poppins-Medium;
+     font-size: 20px;
+     margin: 100px 0 36px 0;
+     color: #000000;
+}
+.loginmain p{
+    color: #000000;
+    margin-bottom: 52px;
+    font-size: 14px;
+    width: 356px;
+}
+.loginmain p span, .loginmain h3 span{
+    font-family:poppins-regular ;
+
+}
+.trid,.me,.email{
+width: 382px;
+padding: 30px 16px;
+border: 2px solid #000000;
+border-radius: 17px;
+}
+.me{
+    font-family:poppins-regular ;
+font-size: 26px;
+color: #ffffff;
+background-color: #000000;
+margin-top: 50px;
+}
+.email{
+    padding-left: 96px;
+  
+
+}
+.loginmain .ra{
+      position: relative;
+      margin-top: 52px;
+}
+.ra::before{
+    content: "";
+    position: absolute;
+    display: block;
+    width:34px ;
+    height: 28px;
+    background-image: url(../img/email.png);
+    background-size: 100%;
+    top: 28px;
+    left: 40px;
+}
+.loginmain .signup{
+    font-family:poppins-regular ;
+margin-top: 38px;
+}
+.loginmain .signup a{
+    color: #000000;
+    text-decoration: underline;
+}
+.loginmain .lwp{
+    width: 416px;
+}
+.loginmain .line{
+    width: 78px;
+    height: 1px;
+    background-color: #000000;
+}
+.loginmain .lwp p{
+    margin-bottom: 0;
+    width: auto;
+    font-size: 20px;
+}
+.create h3{
+    margin-top: 28px;
+    margin-bottom: 48px;
+}
+.loginmain p{
+    font-family: Poppins-Medium;
+}
+.create p:nth-child(3){
+    margin-bottom:22px;
+}
+.form{
+    width: 352px ;
+}
+.form input{
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 18px;
+    font-family:Poppins-Medium  ;
+    border: 2px solid #000000;
+    border-radius: 13px;
+    margin-bottom: 28px;
+}
+.form input::placeholder{
+    color: #000000;
+}
+.form input[type="checkbox"]{
+    width: 22px;
+}
+.form label,.form .privacy{
+  width: 280px; 
+  font-size: 16px; 
+  font-family: Poppins-Medium;
+   margin-bottom: 26px;
+}
+.form label a, .form .privacy a{
+    color: #000000;
+    text-decoration: underline;
+}
+.form input[type="checkbox"].chu{
+    visibility: hidden;
+}
+.form input[type="submit"]{
+background-color: #000000;
+color: #ffffff;
+}
+
+
